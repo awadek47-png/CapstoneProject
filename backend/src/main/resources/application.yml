@@ -1,0 +1,52 @@
+server:
+  port: ${SERVER_PORT:8080}
+
+spring:
+  application:
+    name: bookworm-backend
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/bookworm}
+    username: ${DB_USER:bookworm}
+    password: ${DB_PASSWORD:bookworm}
+  flyway:
+    enabled: ${FLYWAY_ENABLED:true}
+    # Single source of migrations is db/migrations (relative to the backend/ working directory).
+    # Use "classpath:db/migration" or an absolute filesystem path in containers.
+    locations: ${FLYWAY_LOCATIONS:filesystem:../db/migrations}
+  jackson:
+    serialization:
+      write-dates-as-timestamps: false
+    time-zone: UTC
+
+management:
+  endpoints:
+    web:
+      base-path: /actuator
+      exposure:
+        include: health
+
+springdoc:
+  swagger-ui:
+    path: /swagger-ui.html
+  api-docs:
+    path: /v3/api-docs
+
+logging:
+  pattern:
+    level: "%5p [%X{traceId:-}]"
+
+app:
+  api-base-path: /api/v1
+  timezone: ${APP_TIMEZONE:Asia/Kolkata}
+  jwt:
+    # Must be at least 32 bytes. Override in every non-local environment.
+    secret: ${JWT_SECRET:dev-only-secret-change-me-0123456789abcdef0123456789}
+    ttl-seconds: ${JWT_TTL_SECONDS:86400}
+  admin:
+    # Optional: creates this ADMIN member at startup when both are set (no admin is seeded in the DB).
+    email: ${BOOKWORM_ADMIN_EMAIL:}
+    password: ${BOOKWORM_ADMIN_PASSWORD:}
+  returns:
+    # Mock: no approval endpoint exists in the contract, so return requests are approved on creation
+    # and a return shipment is scheduled immediately.
+    auto-approve: ${RETURNS_AUTO_APPROVE:true}

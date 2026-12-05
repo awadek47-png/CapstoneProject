@@ -1,0 +1,9 @@
+com/bookworm/catalog/service/RecommendationScorerTest.class
+com/bookworm/ShopFlowIT.class
+com/bookworm/order/service/OrderStateMachineTest.class
+com/bookworm/MemberFlowIT.class
+com/bookworm/payment/service/PaymentServiceIdempotencyTest.class
+com/bookworm/AbstractApiIT.class
+com/bookworm/order/service/PricingCalculatorTest.class
+com/bookworm/payment/gateway/MockPaymentGatewayTest.class
+com/bookworm/AbstractApiIT$CleanMigrate.class

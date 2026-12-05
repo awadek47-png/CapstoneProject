@@ -1,0 +1,13 @@
+spring:
+  datasource:
+    url: ${TEST_DB_URL:jdbc:postgresql://localhost:5432/bookworm_test}
+    username: ${TEST_DB_USER:bookworm}
+    password: ${TEST_DB_PASSWORD:bookworm}
+  flyway:
+    # The test database is wiped and re-migrated once per Spring context (see AbstractApiIT).
+    clean-disabled: false
+
+app:
+  admin:
+    email: admin@bookworm.test
+    password: Admin@1234

@@ -1,0 +1,8 @@
+/Users/ashwiniwadekar/.bob/playground/backend/src/test/java/com/bookworm/AbstractApiIT.java
+/Users/ashwiniwadekar/.bob/playground/backend/src/test/java/com/bookworm/MemberFlowIT.java
+/Users/ashwiniwadekar/.bob/playground/backend/src/test/java/com/bookworm/ShopFlowIT.java
+/Users/ashwiniwadekar/.bob/playground/backend/src/test/java/com/bookworm/catalog/service/RecommendationScorerTest.java
+/Users/ashwiniwadekar/.bob/playground/backend/src/test/java/com/bookworm/order/service/OrderStateMachineTest.java
+/Users/ashwiniwadekar/.bob/playground/backend/src/test/java/com/bookworm/order/service/PricingCalculatorTest.java
+/Users/ashwiniwadekar/.bob/playground/backend/src/test/java/com/bookworm/payment/gateway/MockPaymentGatewayTest.java
+/Users/ashwiniwadekar/.bob/playground/backend/src/test/java/com/bookworm/payment/service/PaymentServiceIdempotencyTest.java
